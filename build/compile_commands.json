@@ -1,0 +1,74 @@
+[
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -g -o CMakeFiles\\RepasoOpenMp.dir\\Debug\\main.cpp.obj -c C:\\tools\\OpenMpRepaso\\main.cpp",
+  "file": "C:/tools/OpenMpRepaso/main.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/Debug/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -g -o CMakeFiles\\RepasoOpenMp.dir\\Debug\\openmp_e1.cpp.obj -c C:\\tools\\OpenMpRepaso\\openmp_e1.cpp",
+  "file": "C:/tools/OpenMpRepaso/openmp_e1.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e1.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -g -o CMakeFiles\\RepasoOpenMp.dir\\Debug\\openmp_e2.cpp.obj -c C:\\tools\\OpenMpRepaso\\openmp_e2.cpp",
+  "file": "C:/tools/OpenMpRepaso/openmp_e2.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e2.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -g -o CMakeFiles\\RepasoOpenMp.dir\\Debug\\openmp_e3.cpp.obj -c C:\\tools\\OpenMpRepaso\\openmp_e3.cpp",
+  "file": "C:/tools/OpenMpRepaso/openmp_e3.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e3.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -O3 -DNDEBUG -o CMakeFiles\\RepasoOpenMp.dir\\Release\\main.cpp.obj -c C:\\tools\\OpenMpRepaso\\main.cpp",
+  "file": "C:/tools/OpenMpRepaso/main.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/Release/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -O3 -DNDEBUG -o CMakeFiles\\RepasoOpenMp.dir\\Release\\openmp_e1.cpp.obj -c C:\\tools\\OpenMpRepaso\\openmp_e1.cpp",
+  "file": "C:/tools/OpenMpRepaso/openmp_e1.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/Release/openmp_e1.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -O3 -DNDEBUG -o CMakeFiles\\RepasoOpenMp.dir\\Release\\openmp_e2.cpp.obj -c C:\\tools\\OpenMpRepaso\\openmp_e2.cpp",
+  "file": "C:/tools/OpenMpRepaso/openmp_e2.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/Release/openmp_e2.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -O3 -DNDEBUG -o CMakeFiles\\RepasoOpenMp.dir\\Release\\openmp_e3.cpp.obj -c C:\\tools\\OpenMpRepaso\\openmp_e3.cpp",
+  "file": "C:/tools/OpenMpRepaso/openmp_e3.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/Release/openmp_e3.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -O2 -g -DNDEBUG -o CMakeFiles\\RepasoOpenMp.dir\\RelWithDebInfo\\main.cpp.obj -c C:\\tools\\OpenMpRepaso\\main.cpp",
+  "file": "C:/tools/OpenMpRepaso/main.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/RelWithDebInfo/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -O2 -g -DNDEBUG -o CMakeFiles\\RepasoOpenMp.dir\\RelWithDebInfo\\openmp_e1.cpp.obj -c C:\\tools\\OpenMpRepaso\\openmp_e1.cpp",
+  "file": "C:/tools/OpenMpRepaso/openmp_e1.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/RelWithDebInfo/openmp_e1.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -O2 -g -DNDEBUG -o CMakeFiles\\RepasoOpenMp.dir\\RelWithDebInfo\\openmp_e2.cpp.obj -c C:\\tools\\OpenMpRepaso\\openmp_e2.cpp",
+  "file": "C:/tools/OpenMpRepaso/openmp_e2.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/RelWithDebInfo/openmp_e2.cpp.obj"
+},
+{
+  "directory": "C:/tools/OpenMpRepaso/build",
+  "command": "C:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include  -mavx2 -fopenmp -O2 -g -DNDEBUG -o CMakeFiles\\RepasoOpenMp.dir\\RelWithDebInfo\\openmp_e3.cpp.obj -c C:\\tools\\OpenMpRepaso\\openmp_e3.cpp",
+  "file": "C:/tools/OpenMpRepaso/openmp_e3.cpp",
+  "output": "C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir/RelWithDebInfo/openmp_e3.cpp.obj"
+}
+]

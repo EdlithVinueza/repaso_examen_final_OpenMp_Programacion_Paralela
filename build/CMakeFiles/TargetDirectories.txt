@@ -1,0 +1,3 @@
+C:/tools/OpenMpRepaso/build/CMakeFiles/RepasoOpenMp.dir
+C:/tools/OpenMpRepaso/build/CMakeFiles/edit_cache.dir
+C:/tools/OpenMpRepaso/build/CMakeFiles/rebuild_cache.dir

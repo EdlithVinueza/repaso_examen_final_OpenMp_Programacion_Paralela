@@ -1,0 +1,20 @@
+# ninja log v7
+5	589	7924744916278048	CMakeFiles/RepasoOpenMp.dir/Debug/main.cpp.obj	fc180492c7f6986f
+589	1811	7924744922130849	Debug/RepasoOpenMp.exe	f4a6d483201a47ae
+14	1045	7924743618319825	CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e1.cpp.obj	fda3465d3d227033
+34	1851	7924743293507841	CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e2.cpp.obj	d6b0026dc8d286a3
+14	981	7924755650323267	CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e2.cpp.obj	d6b0026dc8d286a3
+9	1001	7924755650278108	CMakeFiles/RepasoOpenMp.dir/Debug/main.cpp.obj	fc180492c7f6986f
+8	615	7924757719984204	CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e3.cpp.obj	35a87bd995aa9c37
+7	589	7924758720138464	CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e3.cpp.obj	35a87bd995aa9c37
+590	1971	7924758725951101	Debug/RepasoOpenMp.exe	7e54c040b1a9f3e2
+12	665	7924760004853035	CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e3.cpp.obj	35a87bd995aa9c37
+665	1817	7924760011380838	Debug/RepasoOpenMp.exe	7e54c040b1a9f3e2
+6	718	7924760890679173	CMakeFiles/RepasoOpenMp.dir/Debug/main.cpp.obj	fc180492c7f6986f
+719	1852	7924760897806718	Debug/RepasoOpenMp.exe	7e54c040b1a9f3e2
+12	733	7924761934942077	CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e3.cpp.obj	35a87bd995aa9c37
+11	811	7924762254448511	CMakeFiles/RepasoOpenMp.dir/Debug/openmp_e3.cpp.obj	35a87bd995aa9c37
+5	873	7924762254394761	CMakeFiles/RepasoOpenMp.dir/Debug/main.cpp.obj	fc180492c7f6986f
+873	2052	7924762263080015	Debug/RepasoOpenMp.exe	7e54c040b1a9f3e2
+18	991	7924764879218634	CMakeFiles/RepasoOpenMp.dir/Debug/main.cpp.obj	fc180492c7f6986f
+992	2678	7924764888947491	Debug/RepasoOpenMp.exe	7e54c040b1a9f3e2

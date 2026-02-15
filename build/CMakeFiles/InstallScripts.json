@@ -1,0 +1,11 @@
+{
+	"Configs" : 
+	[
+		"Debug"
+	],
+	"InstallScripts" : 
+	[
+		"C:/tools/OpenMpRepaso/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
